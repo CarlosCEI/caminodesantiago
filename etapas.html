@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#081216">
+    <meta name="description" content="Todas las etapas publicadas de los principales caminos y variantes jacobeas.">
+    <title>
+      Etapas — Camino · Santiago
+    </title>
+    <link rel="icon" href="svg/shell-star.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap navrow">
+        <a class="brand" href="index.html">
+          <img src="svg/shell-star.svg" alt="">
+          <span>
+            <b>
+              Camino · Santiago
+            </b>
+            <small>
+              WAYFARER / GUÍA DE RUTA
+            </small>
+          </span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="index.html">
+            Inicio
+          </a>
+          <a href="rutas.html">
+            Rutas
+          </a>
+          <a href="etapas.html">
+            Etapas
+          </a>
+          <a href="planifica.html">
+            Planifica
+          </a>
+          <a href="material.html">
+            Material
+          </a>
+        </nav>
+        <a class="button small header-cta" href="planifica.html">
+          ✳ Planifica
+        </a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <div class="crumb">
+            INICIO / ETAPAS
+          </div>
+          <div class="eyebrow">
+            <span class="dot">
+            </span>
+            TODOS LOS CAMINOS · ETAPAS Y VARIANTES
+          </div>
+          <h1>
+            Un paso cada vez.
+            <br>
+            <em>
+              Etapa a etapa.
+            </em>
+          </h1>
+          <p class="lead">
+            Explora etapas de todos los caminos principales. En Francés, Norte, Primitivo, Inglés, Portugués, Vía de la Plata, Invierno y Fisterra se incluyen los tramos gallegos; el Camino de Madrid muestra sus 13 etapas hasta Sahagún, donde enlaza con el Francés.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="filters stages-filters">
+            <label class="filter-label" for="stage-filter">
+              CAMINO
+              <select id="stage-filter" class="field">
+                <option value="">
+                  Todos los caminos
+                </option>
+                <option value="frances">
+                  Camino Francés · tramo gallego
+                </option>
+                <option value="norte">
+                  Camino del Norte · tramo gallego
+                </option>
+                <option value="primitivo">
+                  Camino Primitivo · tramo gallego
+                </option>
+                <option value="ingles">
+                  Camino Inglés · variantes
+                </option>
+                <option value="portugues">
+                  Camino Portugués · interior
+                </option>
+                <option value="costa">
+                  Camino Portugués · costa
+                </option>
+                <option value="plata">
+                  Vía de la Plata / Mozárabe
+                </option>
+                <option value="invierno">
+                  Camino de Invierno
+                </option>
+                <option value="fisterra">
+                  Fisterra y Muxía
+                </option>
+                <option value="madrid">
+                  Camino de Madrid · 13 etapas
+                </option>
+              </select>
+            </label>
+            <label class="filter-label" for="stage-search">
+              BUSCAR
+              <input id="stage-search" class="field" type="search" placeholder="Localidad o etapa…">
+            </label>
+          </div>
+          <p id="stage-summary" class="stage-summary" aria-live="polite">
+          </p>
+          <div id="stage-list" class="stage-list">
+          </div>
+          <p class="notice">
+            En caminos que comienzan fuera de Galicia se muestran las etapas desde su entrada en Galicia hasta Santiago. Las distancias y divisiones pueden variar. La dificultad es orientativa; usa las guías oficiales enlazadas como referencia antes de caminar.
+          </p>
+          <a class="button" href="planifica.html">
+            Ajustar mi plan ↗
+          </a>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                FUENTES PARA SEGUIR EXPLORANDO
+              </div>
+              <h2>
+                Información de confianza.
+              </h2>
+            </div>
+            <p>
+              Consulta las fuentes oficiales para conocer requisitos, trazados y detalles antes de salir.
+            </p>
+          </div>
+          <div class="source-list">
+            <a href="https://oficinadelperegrino.com/preparacion/planificacion/" target="_blank" rel="noopener">
+              Oficina del Peregrino · planificación y rutas oficiales
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://oficinadelperegrino.com/peregrinacion/la-compostela/" target="_blank" rel="noopener">
+              Oficina del Peregrino · condiciones de la Compostela
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://www.spain.info/es/ruta/camino-frances-santiago/" target="_blank" rel="noopener">
+              Spain.info · Camino Francés y consejos de viaje
+              <span>
+                spain.info ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885411/Camino%20Franc%C3%A9s?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · guía oficial del Camino Francés
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885411/Camino%20Franc%C3%A9s?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino Francés
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885414/Camino%20del%20Norte?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino del Norte
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885417/Camino%20Primitivo?version=1.6#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino Primitivo
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885420/Camino%20Ingl%C3%A9s?version=1.3#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino Inglés
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/896633/Camino%20Portugu%C3%A9s?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino Portugués y de la Costa
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/899504/V%C3%ADa%20de%20la%20Plata?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Vía de la Plata / Mozárabe
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/905139/Camino%20de%20Invierno?version=1.3#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Camino de Invierno
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/903516/Camino%20de%20Fisterra%20y%20Mux%C3%ADa.pdf?version=1.2#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · Fisterra y Muxía
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://www.turismodesegovia.com/es/camino-de-santiago/el-camino-de-santiago-de-madrid" target="_blank" rel="noopener">
+              Turismo de Segovia · Camino de Madrid
+              <span>
+                turismodesegovia.com ↗
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="svg/shell-star.svg" alt="">
+              <span>
+                <b>
+                  Camino · Santiago
+                </b>
+                <small>
+                  EL VIAJE TAMBIÉN ES EL CAMINO
+                </small>
+              </span>
+            </a>
+            <p>
+              Una guía de inspiración y planificación. Comprueba datos, servicios y condiciones sobre el terreno antes de emprender cada etapa.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="rutas.html">
+              Explorar rutas
+            </a>
+            <a href="etapas.html">
+              Etapas
+            </a>
+            <a href="planifica.html">
+              Planificador
+            </a>
+            <a href="material.html">
+              Equipamiento
+            </a>
+          </div>
+        </div>
+        <div class="copyright">
+          GUÍA INDEPENDIENTE · DISTANCIAS ORIENTATIVAS · BUEN CAMINO.
+        </div>
+      </div>
+    </footer>
+    <div class="toast" role="status">
+    </div>
+    <script src="js/app.js">
+    </script>
+    <script src="js/stages.js">
+    </script>
+  </body>
+</html>
