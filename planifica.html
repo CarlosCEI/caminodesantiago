@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081216">
+    <meta name="description" content="Planifica tu Camino de Santiago con ruta, ritmo, días de descanso, presupuesto y calendario orientativo.">
+    <title>
+      Planifica tu Camino — Camino · Santiago
+    </title>
+    <link rel="icon" href="svg/shell-star.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap navrow">
+        <a class="brand" href="index.html">
+          <img src="svg/shell-star.svg" alt="">
+          <span>
+            <b>
+              Camino · Santiago
+            </b>
+            <small>
+              WAYFARER / GUÍA DE RUTA
+            </small>
+          </span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="index.html">
+            Inicio
+          </a>
+          <a href="rutas.html">
+            Rutas
+          </a>
+          <a href="etapas.html">
+            Etapas
+          </a>
+          <a href="planifica.html">
+            Planifica
+          </a>
+          <a href="material.html">
+            Material
+          </a>
+        </nav>
+        <a class="button small header-cta" href="planifica.html">
+          ✳ Planifica
+        </a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main class="trip-planner-page">
+      <section class="planner-hero">
+        <div class="wrap planner-hero-grid">
+          <div>
+            <div class="crumb">
+              INICIO / PLANIFICACIÓN / VIAJE
+            </div>
+            <div class="eyebrow">
+              <span class="dot">
+              </span>
+              PLAN DE RUTA · TRIP CONTROL CENTER
+            </div>
+            <h1>
+              De la idea
+              <br>
+              <em>
+                al camino.
+              </em>
+            </h1>
+            <p class="lead">
+              Diseña una propuesta completa: elige por dónde empiezas, fija tu ritmo y reparte los días con margen para disfrutar el recorrido.
+            </p>
+          </div>
+          <div class="planner-hero-card">
+            <div class="planner-hero-card-top">
+              <span>
+                JOURNEY / BUILDER
+              </span>
+              <span class="planner-live-dot">
+                ● ONLINE
+              </span>
+            </div>
+            <div class="route-schematic" aria-hidden="true">
+              <span class="route-line">
+              </span>
+              <span class="route-node route-node--start">
+              </span>
+              <span class="route-node route-node--middle">
+              </span>
+              <span class="route-node route-node--end">
+                <i>
+                  ✳
+                </i>
+              </span>
+              <span class="route-label route-label--start">
+                TU ORIGEN
+              </span>
+              <span class="route-label route-label--middle">
+                CADA PASO
+              </span>
+              <span class="route-label route-label--end">
+                COMPOSTELA
+              </span>
+            </div>
+            <div class="planner-hero-card-bottom">
+              <span>
+                RUTA PERSONALIZADA
+              </span>
+              <span>
+                42°52′ N · 8°32′ O
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="trip-planner-section">
+        <div class="wrap">
+          <div class="planner-section-intro">
+            <div>
+              <div class="eyebrow">
+                01 / TU VIAJE, A TU MEDIDA
+              </div>
+              <h2>
+                Cuéntame tu plan.
+              </h2>
+            </div>
+            <p>
+              Las cifras son orientativas. Comprueba etapas, desniveles, alojamientos y servicios antes de reservar o salir.
+            </p>
+          </div>
+          <div class="trip-planner-layout">
+            <form id="planner-form" class="trip-form">
+              <div class="trip-form-block">
+                <div class="trip-block-head">
+                  <span>
+                    01
+                  </span>
+                  <div>
+                    <h3>
+                      El camino
+                    </h3>
+                    <p>
+                      Ruta, origen y forma de avanzar.
+                    </p>
+                  </div>
+                </div>
+                <div class="trip-form-grid">
+                  <label class="trip-field trip-field--wide" for="route-select">
+                    CAMINO
+                    <select id="route-select" class="field">
+                      <option value="frances">
+                        Camino Francés
+                      </option>
+                      <option value="norte">
+                        Camino del Norte
+                      </option>
+                      <option value="primitivo">
+                        Camino Primitivo
+                      </option>
+                      <option value="portugues">
+                        Camino Portugués · interior
+                      </option>
+                      <option value="costa">
+                        Camino Portugués · costa
+                      </option>
+                      <option value="ingles">
+                        Camino Inglés
+                      </option>
+                      <option value="plata">
+                        Vía de la Plata / Camino Mozárabe
+                      </option>
+                      <option value="invierno">
+                        Camino de Invierno
+                      </option>
+                      <option value="fisterra">
+                        Fisterra y Muxía · desde Santiago
+                      </option>
+                      <option value="madrid">
+                        Camino de Madrid · hasta Sahagún
+                      </option>
+                    </select>
+                  </label>
+                  <label class="trip-field" for="start-select">
+                    PUNTO DE INICIO
+                    <select id="start-select" class="field">
+                    </select>
+                  </label>
+                  <label class="trip-field" for="travel-mode">
+                    MODO
+                    <select id="travel-mode" class="field">
+                      <option value="walk">
+                        A pie
+                      </option>
+                      <option value="bike">
+                        En bicicleta
+                      </option>
+                      <option value="horse">
+                        A caballo
+                      </option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+              <div class="trip-form-block">
+                <div class="trip-block-head">
+                  <span>
+                    02
+                  </span>
+                  <div>
+                    <h3>
+                      Tu ritmo
+                    </h3>
+                    <p>
+                      Jornadas de marcha y pausas.
+                    </p>
+                  </div>
+                </div>
+                <div class="trip-form-grid">
+                  <label class="trip-field" for="trip-days">
+                    DÍAS TOTALES DISPONIBLES
+                    <input id="trip-days" class="field" type="number" min="1" max="90" value="35" required>
+                  </label>
+                  <label class="trip-field" for="rest-days">
+                    DÍAS DE DESCANSO
+                    <select id="rest-days" class="field">
+                      <option value="0">
+                        Sin días extra
+                      </option>
+                      <option value="1">
+                        1 día
+                      </option>
+                      <option value="2" selected>
+                        2 días
+                      </option>
+                      <option value="3">
+                        3 días
+                      </option>
+                      <option value="4">
+                        4 días
+                      </option>
+                      <option value="5">
+                        5 días
+                      </option>
+                    </select>
+                  </label>
+                  <label class="trip-field trip-field--wide" for="daily-pace">
+                    OBJETIVO DE MARCHA POR DÍA
+                    <span class="pace-row">
+                      <input id="daily-pace" type="range" min="12" max="35" step="1" value="22">
+                      <output id="daily-pace-value">
+                        22 km
+                      </output>
+                    </span>
+                  </label>
+                </div>
+              </div>
+              <div class="trip-form-block">
+                <div class="trip-block-head">
+                  <span>
+                    03
+                  </span>
+                  <div>
+                    <h3>
+                      Fechas y presupuesto
+                    </h3>
+                    <p>
+                      Una referencia para organizar el calendario.
+                    </p>
+                  </div>
+                </div>
+                <div class="trip-form-grid">
+                  <label class="trip-field" for="departure-date">
+                    FECHA DE SALIDA
+                    <input id="departure-date" class="field" type="date">
+                  </label>
+                  <label class="trip-field" for="daily-budget">
+                    PRESUPUESTO DIARIO · €
+                    <input id="daily-budget" class="field" type="number" min="0" max="500" step="5" value="65">
+                  </label>
+                </div>
+              </div>
+              <div class="trip-form-footer">
+                <span id="planner-save-status" class="save-status">
+                  <i>
+                  </i>
+                  Preferencias guardadas en este dispositivo
+                </span>
+                <button class="button" type="submit">
+                  Diseñar mi itinerario
+                  <span>
+                    ↗
+                  </span>
+                </button>
+              </div>
+              <p id="planner-form-message" class="planner-form-message" aria-live="polite" hidden>
+              </p>
+            </form>
+            <aside class="planner-side-note">
+              <div class="side-note-card">
+                <div class="eyebrow">
+                  ANTES DE DECIDIR
+                </div>
+                <h3>
+                  El mejor plan deja espacio.
+                </h3>
+                <p>
+                  Los kilómetros diarios no cuentan toda la historia: el desnivel, el calor, la lluvia y los servicios cambian el esfuerzo de cada etapa.
+                </p>
+                <div class="side-note-rule">
+                  <span>
+                    01
+                  </span>
+                  Revisa el perfil del terreno
+                </div>
+                <div class="side-note-rule">
+                  <span>
+                    02
+                  </span>
+                  Reserva margen para descansar
+                </div>
+                <div class="side-note-rule">
+                  <span>
+                    03
+                  </span>
+                  Confirma servicios en temporada
+                </div>
+              </div>
+              <div class="planner-saved-note">
+                <span>
+                  ✳
+                </span>
+                <p>
+                  Tu borrador se guarda en este navegador. No se envía a ningún servidor.
+                </p>
+              </div>
+            </aside>
+          </div>
+          <section id="planner-result" class="itinerary-result" hidden aria-live="polite">
+          </section>
+        </div>
+      </section>
+      <section class="planner-compostela-section">
+        <div class="wrap banner">
+          <div>
+            <div class="eyebrow">
+              LA COMPOSTELA
+            </div>
+            <h2>
+              Consulta los requisitos antes de ponerte en marcha.
+            </h2>
+            <p>
+              La Oficina del Peregrino publica las condiciones vigentes para acreditar la peregrinación.
+            </p>
+          </div>
+          <a class="button" target="_blank" rel="noopener" href="https://oficinadelperegrino.com/peregrinacion/la-compostela/">
+            Ver requisitos ↗
+          </a>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                FUENTES PARA SEGUIR EXPLORANDO
+              </div>
+              <h2>
+                Contrasta tu itinerario.
+              </h2>
+            </div>
+            <p>
+              Usa el borrador como punto de partida y confirma los datos en fuentes oficiales.
+            </p>
+          </div>
+          <div class="source-list">
+            <a href="https://oficinadelperegrino.com/preparacion/planificacion/" target="_blank" rel="noopener">
+              Oficina del Peregrino · planificación y rutas oficiales
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://oficinadelperegrino.com/peregrinacion/la-compostela/" target="_blank" rel="noopener">
+              Oficina del Peregrino · condiciones de la Compostela
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://www.spain.info/es/ruta/camino-frances-santiago/" target="_blank" rel="noopener">
+              Spain.info · Camino Francés y consejos de viaje
+              <span>
+                spain.info ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/documents/17639/885411/Camino%20Franc%C3%A9s?version=1.4#page=1" target="_blank" rel="noopener">
+              Turismo de Galicia · etapas del Camino Francés
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="svg/shell-star.svg" alt="">
+              <span>
+                <b>
+                  Camino · Santiago
+                </b>
+                <small>
+                  EL VIAJE TAMBIÉN ES EL CAMINO
+                </small>
+              </span>
+            </a>
+            <p>
+              Una guía de inspiración y planificación. Comprueba datos, servicios y condiciones sobre el terreno antes de emprender cada etapa.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="rutas.html">
+              Explorar rutas
+            </a>
+            <a href="etapas.html">
+              Etapas
+            </a>
+            <a href="planifica.html">
+              Planificador
+            </a>
+            <a href="material.html">
+              Equipamiento
+            </a>
+          </div>
+        </div>
+        <div class="copyright">
+          GUÍA INDEPENDIENTE · DISTANCIAS ORIENTATIVAS · BUEN CAMINO.
+        </div>
+      </div>
+    </footer>
+    <div class="toast" role="status">
+    </div>
+    <script src="js/app.js">
+    </script>
+    <script src="js/planner.js">
+    </script>
+  </body>
+</html>
