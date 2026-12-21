@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#081216">
+    <meta name="description" content="Explora el Camino de Santiago: rutas, etapas, planificación y equipo para tu peregrinación.">
+    <title>
+      Camino · Santiago — Guía de rutas
+    </title>
+    <link rel="icon" href="svg/shell-star.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap navrow">
+        <a class="brand" href="index.html">
+          <img src="svg/shell-star.svg" alt="">
+          <span>
+            <b>
+              Camino · Santiago
+            </b>
+            <small>
+              WAYFARER / GUÍA DE RUTA
+            </small>
+          </span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="index.html">
+            Inicio
+          </a>
+          <a href="rutas.html">
+            Rutas
+          </a>
+          <a href="etapas.html">
+            Etapas
+          </a>
+          <a href="planifica.html">
+            Planifica
+          </a>
+          <a href="material.html">
+            Material
+          </a>
+        </nav>
+        <a class="button small header-cta" href="planifica.html">
+          ✳ Planifica
+        </a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <img class="hero-img" src="img/catedral-santiago.png" alt="Catedral de Santiago de Compostela al atardecer">
+        <div class="wrap">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="dot">
+              </span>
+              TRAZA TU PROPIA SENDA · 42°52′ N 8°32′ O
+            </div>
+            <h1>
+              Hay caminos que
+              <br>
+              te llevan
+              <em>
+                a ti.
+              </em>
+            </h1>
+            <p class="lead">
+              Una guía para descubrir rutas, preparar tus etapas y dar el primer paso hacia Santiago. El ritmo lo marcas tú.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="rutas.html">
+                Explorar caminos
+                <span>
+                  ↗
+                </span>
+              </a>
+              <a class="button outline" href="planifica.html">
+                Diseñar mi ruta
+              </a>
+            </div>
+            <form class="home-quick-plan" id="home-quick-plan">
+              <label for="home-route">
+                EMPIEZA A PLANIFICAR
+              </label>
+              <select id="home-route" aria-label="Elige un camino">
+                <option value="frances">
+                  Camino Francés
+                </option>
+                <option value="norte">
+                  Camino del Norte
+                </option>
+                <option value="primitivo">
+                  Camino Primitivo
+                </option>
+                <option value="portugues">
+                  Camino Portugués · interior
+                </option>
+                <option value="costa">
+                  Camino Portugués · costa
+                </option>
+                <option value="ingles">
+                  Camino Inglés
+                </option>
+                <option value="plata">
+                  Vía de la Plata
+                </option>
+                <option value="invierno">
+                  Camino de Invierno
+                </option>
+                <option value="fisterra">
+                  Fisterra y Muxía
+                </option>
+                <option value="madrid">
+                  Camino de Madrid
+                </option>
+              </select>
+              <label class="home-days-label" for="home-days">
+                DÍAS
+              </label>
+              <input id="home-days" type="number" min="1" max="90" value="14" aria-label="Días disponibles">
+              <button type="submit" aria-label="Abrir planificador">
+                Diseñar mi viaje
+                <span>
+                  ↗
+                </span>
+              </button>
+            </form>
+            <div class="stats">
+              <div class="stat">
+                <strong>
+                  9+
+                </strong>
+                <span>
+                  Rutas históricas
+                </span>
+              </div>
+              <div class="stat">
+                <strong>
+                  100 km
+                </strong>
+                <span>
+                  Mínimo a pie*
+                </span>
+              </div>
+              <div class="stat">
+                <strong>
+                  1 destino
+                </strong>
+                <span>
+                  Santiago · Galicia
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="home-journey-strip" aria-label="Elige cómo empezar tu Camino">
+        <div class="wrap home-journey-inner">
+          <div class="home-journey-label">
+            <span class="eyebrow">
+              UN CAMINO, MUCHAS FORMAS
+            </span>
+            <strong>
+              ¿Cuál será tu primer paso?
+            </strong>
+          </div>
+          <a href="rutas.html">
+            Explorar las rutas
+            <span>
+              ↗
+            </span>
+          </a>
+          <a href="etapas.html">
+            Encontrar mi etapa
+            <span>
+              ↗
+            </span>
+          </a>
+          <a href="material.html">
+            Preparar la mochila
+            <span>
+              ↗
+            </span>
+          </a>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                ELIGE TU HORIZONTE
+              </div>
+              <h2>
+                Cada ruta, un mundo.
+              </h2>
+            </div>
+            <p>
+              Del interior montañoso a la brisa del Cantábrico: encuentra el camino que encaja con tu tiempo y tus ganas.
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <span class="tag">
+                01 / EL CLÁSICO
+              </span>
+              <h3>
+                Camino Francés
+              </h3>
+              <p>
+                De los Pirineos a Galicia, un itinerario de historia, pueblos y paisajes cambiantes.
+              </p>
+              <div class="metric">
+                ≈ 780 km
+              </div>
+              <a class="card-link" href="rutas.html#frances">
+                Ver recorrido ↗
+              </a>
+            </article>
+            <article class="card">
+              <span class="tag">
+                02 / EL ATLÁNTICO
+              </span>
+              <h3>
+                Camino del Norte
+              </h3>
+              <p>
+                Una travesía costera de acantilados, villas marineras y verde cantábrico.
+              </p>
+              <div class="metric">
+                ≈ 825 km
+              </div>
+              <a class="card-link" href="rutas.html#norte">
+                Ver recorrido ↗
+              </a>
+            </article>
+            <article class="card">
+              <span class="tag">
+                03 / EL ORIGINAL
+              </span>
+              <h3>
+                Camino Primitivo
+              </h3>
+              <p>
+                Montaña, silencio y tradición en una de las rutas históricas más evocadoras.
+              </p>
+              <div class="metric">
+                ≈ 320 km
+              </div>
+              <a class="card-link" href="rutas.html#primitivo">
+                Ver recorrido ↗
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap feature">
+          <div class="feature-copy">
+            <div class="eyebrow">
+              ANTES DEL PRIMER PASO
+            </div>
+            <h2>
+              Menos prisa.
+              <br>
+              Más camino.
+            </h2>
+            <p>
+              No hay una sola forma de llegar a Santiago. Elige un trazado, ajusta las jornadas a tu condición física y deja sitio para lo inesperado.
+            </p>
+            <div class="checks">
+              <div class="check">
+                01 — Define tus días disponibles
+              </div>
+              <div class="check">
+                02 — Elige una ruta oficial
+              </div>
+              <div class="check">
+                03 — Reparte el esfuerzo
+              </div>
+              <div class="check">
+                04 — Verifica servicios actuales
+              </div>
+            </div>
+            <a class="button" href="planifica.html">
+              Preparar mi viaje ↗
+            </a>
+          </div>
+          <div class="shell-showcase" id="shell-showcase">
+            <img class="shell-fallback" src="img/concha-holografica.png" alt="Concha de vieira holográfica, símbolo del Camino" loading="lazy">
+            <canvas class="shell-canvas" id="shell-canvas" aria-label="Concha de vieira tridimensional interactiva. Arrastra para girarla.">
+            </canvas>
+            <span class="shell-hint" aria-hidden="true">
+              ↔ ARRASTRA PARA GIRAR
+            </span>
+            <span class="shell-coordinates" aria-hidden="true">
+              SHELL / RELIEF STUDY · 3D
+            </span>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap banner">
+          <div>
+            <div class="eyebrow">
+              TU MOCHILA · TU COMPAÑERA
+            </div>
+            <h2>
+              Lleva lo que importa. Deja espacio para el resto.
+            </h2>
+            <p>
+              Una lista útil para preparar el equipo sin cargar de más.
+            </p>
+          </div>
+          <a class="button" href="material.html">
+            Ver lista de equipo ↗
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="svg/shell-star.svg" alt="">
+              <span>
+                <b>
+                  Camino · Santiago
+                </b>
+                <small>
+                  EL VIAJE TAMBIÉN ES EL CAMINO
+                </small>
+              </span>
+            </a>
+            <p>
+              Una guía de inspiración y planificación. Comprueba datos, servicios y condiciones sobre el terreno antes de emprender cada etapa.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="rutas.html">
+              Explorar rutas
+            </a>
+            <a href="etapas.html">
+              Etapas
+            </a>
+            <a href="planifica.html">
+              Planificador
+            </a>
+            <a href="material.html">
+              Equipamiento
+            </a>
+          </div>
+        </div>
+        <div class="copyright">
+          GUÍA INDEPENDIENTE · DISTANCIAS ORIENTATIVAS · BUEN CAMINO.
+        </div>
+      </div>
+    </footer>
+    <div class="toast" role="status">
+    </div>
+    <script src="js/app.js">
+    </script>
+    <script src="js/shell-3d.js">
+    </script>
+  </body>
+</html>
