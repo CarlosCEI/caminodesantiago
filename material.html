@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081216">
+    <meta name="description" content="Prepara tu mochila para el Camino: checklist interactiva, peso estimado y recomendaciones por estación y ruta.">
+    <title>
+      Material — Camino · Santiago
+    </title>
+    <link rel="icon" href="svg/shell-star.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap navrow">
+        <a class="brand" href="index.html">
+          <img src="svg/shell-star.svg" alt="">
+          <span>
+            <b>
+              Camino · Santiago
+            </b>
+            <small>
+              WAYFARER / GUÍA DE RUTA
+            </small>
+          </span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="index.html">
+            Inicio
+          </a>
+          <a href="rutas.html">
+            Rutas
+          </a>
+          <a href="etapas.html">
+            Etapas
+          </a>
+          <a href="planifica.html">
+            Planifica
+          </a>
+          <a href="material.html">
+            Material
+          </a>
+        </nav>
+        <a class="button small header-cta" href="planifica.html">
+          ✳ Planifica
+        </a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main class="packing-page">
+      <section class="packing-hero">
+        <div class="wrap packing-hero-grid">
+          <div>
+            <div class="crumb">
+              INICIO / EQUIPAMIENTO / CONFIGURADOR
+            </div>
+            <div class="eyebrow">
+              <span class="dot">
+              </span>
+              ESTACIÓN DE PREPARACIÓN · KIT BUILDER 02.6
+            </div>
+            <h1>
+              Tu mochila.
+              <br>
+              <em>
+                Tu estrategia.
+              </em>
+            </h1>
+            <p class="lead">
+              Prepara el equipo con cabeza: elige temporada y terreno, comprueba cada pieza y controla el peso antes de salir.
+            </p>
+          </div>
+          <div class="pack-visual" aria-label="Vista ilustrada de una mochila de peregrino">
+            <div class="pack-orbit pack-orbit--one">
+            </div>
+            <div class="pack-orbit pack-orbit--two">
+            </div>
+            <div class="pack-gridline">
+            </div>
+            <div class="pack-silhouette">
+              <span class="pack-roll">
+              </span>
+              <span class="pack-body">
+              </span>
+              <span class="pack-pocket">
+              </span>
+              <span class="pack-strap pack-strap--left">
+              </span>
+              <span class="pack-strap pack-strap--right">
+              </span>
+              <span class="pack-buckle">
+              </span>
+            </div>
+            <div class="pack-coordinate pack-coordinate--top">
+              PACK // SYS. READY
+            </div>
+            <div class="pack-coordinate pack-coordinate--bottom">
+              CAMINO EQUIPMENT / 01
+            </div>
+            <span class="pack-signal">
+              <i>
+              </i>
+              KIT LOCAL ACTIVO
+            </span>
+          </div>
+        </div>
+      </section>
+      <section class="packing-controls-section">
+        <div class="wrap">
+          <div class="packing-controls">
+            <div class="packing-control-heading">
+              <span class="control-index">
+                01
+              </span>
+              <div>
+                <div class="eyebrow">
+                  CONFIGURACIÓN DE VIAJE
+                </div>
+                <h2>
+                  Adapta tu lista
+                </h2>
+              </div>
+            </div>
+            <label class="packing-select-label" for="gear-season">
+              TEMPORADA
+              <select id="gear-season" class="field">
+                <option value="spring">
+                  Primavera
+                </option>
+                <option value="summer">
+                  Verano
+                </option>
+                <option value="autumn">
+                  Otoño
+                </option>
+                <option value="winter">
+                  Invierno
+                </option>
+              </select>
+            </label>
+            <label class="packing-select-label" for="gear-terrain">
+              TERRENO PRINCIPAL
+              <select id="gear-terrain" class="field">
+                <option value="mixed">
+                  Mixto / Camino Francés
+                </option>
+                <option value="coast">
+                  Costa / Camino del Norte
+                </option>
+                <option value="mountain">
+                  Montaña / Primitivo
+                </option>
+                <option value="galicia">
+                  Galicia / Francés final
+                </option>
+              </select>
+            </label>
+            <label class="packing-select-label target-control" for="gear-target">
+              OBJETIVO DE MOCHILA
+              <span class="target-input-row">
+                <input id="gear-target" type="range" min="5" max="14" step="0.5" value="8">
+                <output id="gear-target-value">
+                  8 kg
+                </output>
+              </span>
+            </label>
+          </div>
+          <div class="packing-actions">
+            <span id="gear-save-status" class="save-status">
+              <i>
+              </i>
+              Guardado automático en este dispositivo
+            </span>
+            <div class="packing-action-buttons">
+              <button id="gear-essentials" class="button outline small" type="button">
+                Marcar esenciales
+              </button>
+              <button id="gear-recommended" class="button outline small" type="button">
+                Añadir sugeridos
+              </button>
+              <button id="gear-print" class="button outline small" type="button">
+                Imprimir lista
+              </button>
+              <button id="gear-reset" class="button text-button small" type="button">
+                Reiniciar
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="packing-dashboard-section">
+        <div class="wrap">
+          <div class="packing-stats" aria-live="polite">
+            <article class="packing-stat">
+              <span class="packing-stat-label">
+                LISTA COMPLETADA
+              </span>
+              <strong id="gear-progress-count">
+                0 / 0
+              </strong>
+              <span class="packing-stat-foot" id="gear-progress-copy">
+                Aún no has preparado el kit
+              </span>
+            </article>
+            <article class="packing-stat packing-stat--featured">
+              <span class="packing-stat-label">
+                PESO ESTIMADO
+              </span>
+              <strong>
+                <span id="gear-weight">
+                  0,0
+                </span>
+                <small>
+                  kg
+                </small>
+              </strong>
+              <span class="packing-stat-foot" id="gear-weight-copy">
+                Objetivo: 8 kg
+              </span>
+            </article>
+            <article class="packing-stat">
+              <span class="packing-stat-label">
+                PIEZAS ESENCIALES
+              </span>
+              <strong id="gear-essential-count">
+                0 / 0
+              </strong>
+              <span class="packing-stat-foot">
+                Documentos, seguridad y básicos
+              </span>
+            </article>
+            <article class="packing-stat">
+              <span class="packing-stat-label">
+                KIT PERSONAL
+              </span>
+              <strong id="gear-season-label">
+                PRIMAVERA
+              </strong>
+              <span class="packing-stat-foot" id="gear-terrain-label">
+                Terreno mixto
+              </span>
+            </article>
+          </div>
+          <div class="weight-panel">
+            <div class="weight-panel-copy">
+              <span class="eyebrow">
+                LECTURA DE CARGA
+              </span>
+              <p id="gear-weight-message">
+                Añade artículos para ver cómo se compara tu peso con el objetivo.
+              </p>
+            </div>
+            <div class="weight-track-wrap">
+              <div class="weight-track" role="progressbar" aria-label="Peso de mochila frente al objetivo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="gear-weight-bar">
+                </span>
+                <i class="weight-goal-marker">
+                </i>
+              </div>
+              <div class="weight-track-labels">
+                <span>
+                  0 kg
+                </span>
+                <span id="gear-target-caption">
+                  OBJETIVO · 8 kg
+                </span>
+                <span>
+                  14 kg
+                </span>
+              </div>
+            </div>
+            <div id="gear-weight-state" class="weight-state">
+              EN ESPERA
+            </div>
+          </div>
+          <div class="gear-workspace">
+            <div class="gear-catalog-panel">
+              <div class="gear-catalog-head">
+                <div>
+                  <div class="eyebrow">
+                    02 / INVENTARIO PERSONAL
+                  </div>
+                  <h2>
+                    La lista de equipo
+                  </h2>
+                </div>
+                <label class="gear-search-label" for="gear-search">
+                  BUSCAR
+                  <input id="gear-search" type="search" class="field" placeholder="Ej. calcetines, credencial…">
+                </label>
+              </div>
+              <div id="gear-filters" class="gear-filter-row" role="group" aria-label="Filtrar equipo por categoría">
+                <button class="gear-filter is-active" type="button" data-gear-filter="all">
+                  Todo
+                  <span id="gear-total-items">
+                    0
+                  </span>
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="essentials">
+                  Esenciales
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="clothing">
+                  Ropa
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="sleep">
+                  Mochila y descanso
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="health">
+                  Salud
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="documents">
+                  Documentación
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="tech">
+                  Tecnología
+                </button>
+                <button class="gear-filter" type="button" data-gear-filter="extras">
+                  Extras
+                </button>
+              </div>
+              <div id="gear-catalog" class="gear-catalog">
+              </div>
+              <p id="gear-empty" class="gear-empty" hidden>
+                No hay artículos con ese filtro. Cambia la búsqueda o la categoría.
+              </p>
+            </div>
+            <aside class="gear-sidebar">
+              <div class="sidebar-card sidebar-card--tips">
+                <div class="eyebrow">
+                  03 / RECOMENDACIÓN DE RUTA
+                </div>
+                <h3 id="gear-tip-title">
+                  Viaja ligero, camina mejor.
+                </h3>
+                <p id="gear-tip-copy">
+                  El peso exacto depende de tu equipo. Prueba la mochila cargada antes de empezar y ajusta cada jornada a tu comodidad.
+                </p>
+                <div id="gear-tip-list" class="gear-tip-list">
+                </div>
+              </div>
+              <div class="sidebar-card weight-breakdown-card">
+                <div class="eyebrow">
+                  DISTRIBUCIÓN DEL PESO
+                </div>
+                <div id="gear-breakdown" class="gear-breakdown">
+                </div>
+              </div>
+              <div class="sidebar-reminder">
+                <span>
+                  ✳
+                </span>
+                <p>
+                  El peso mostrado es una estimación del material marcado. El agua, la comida y los objetos personales cambian durante el camino.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="svg/shell-star.svg" alt="">
+              <span>
+                <b>
+                  Camino · Santiago
+                </b>
+                <small>
+                  EL VIAJE TAMBIÉN ES EL CAMINO
+                </small>
+              </span>
+            </a>
+            <p>
+              Una guía de inspiración y planificación. Comprueba datos, servicios y condiciones sobre el terreno antes de emprender cada etapa.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="rutas.html">
+              Explorar rutas
+            </a>
+            <a href="etapas.html">
+              Etapas
+            </a>
+            <a href="planifica.html">
+              Planificador
+            </a>
+            <a href="material.html">
+              Equipamiento
+            </a>
+          </div>
+        </div>
+        <div class="copyright">
+          GUÍA INDEPENDIENTE · DISTANCIAS ORIENTATIVAS · BUEN CAMINO.
+        </div>
+      </div>
+    </footer>
+    <div class="toast" role="status">
+    </div>
+    <script src="js/app.js">
+    </script>
+    <script src="js/material.js">
+    </script>
+  </body>
+</html>
