@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#081216">
+    <meta name="description" content="Explora rutas del Camino de Santiago, distancias aproximadas y puntos de inicio.">
+    <title>
+      Rutas — Camino · Santiago
+    </title>
+    <link rel="icon" href="svg/shell-star.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap navrow">
+        <a class="brand" href="index.html">
+          <img src="svg/shell-star.svg" alt="">
+          <span>
+            <b>
+              Camino · Santiago
+            </b>
+            <small>
+              WAYFARER / GUÍA DE RUTA
+            </small>
+          </span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="index.html">
+            Inicio
+          </a>
+          <a href="rutas.html">
+            Rutas
+          </a>
+          <a href="etapas.html">
+            Etapas
+          </a>
+          <a href="planifica.html">
+            Planifica
+          </a>
+          <a href="material.html">
+            Material
+          </a>
+        </nav>
+        <a class="button small header-cta" href="planifica.html">
+          ✳ Planifica
+        </a>
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <div class="crumb">
+            INICIO / RUTAS
+          </div>
+          <div class="eyebrow">
+            <span class="dot">
+            </span>
+            UN DESTINO · MUCHOS CAMINOS
+          </div>
+          <h1>
+            Encuentra la ruta
+            <br>
+            que va
+            <em>
+              contigo.
+            </em>
+          </h1>
+          <p class="lead">
+            Las distancias son orientativas y pueden variar según el punto de inicio y las variantes elegidas.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="filters route-filters">
+            <label class="filter-label">
+              CAMINO
+              <select class="field" id="path-filter">
+                <option value="">
+                  Todos los caminos
+                </option>
+                <option value="frances">
+                  Camino Francés
+                </option>
+                <option value="norte">
+                  Camino del Norte
+                </option>
+                <option value="primitivo">
+                  Camino Primitivo
+                </option>
+                <option value="portugues">
+                  Camino Portugués
+                </option>
+                <option value="ingles">
+                  Camino Inglés
+                </option>
+                <option value="fisterra">
+                  Fisterra y Muxía
+                </option>
+                <option value="plata">
+                  Vía de la Plata / Mozárabe
+                </option>
+                <option value="invierno">
+                  Camino de Invierno
+                </option>
+                <option value="madrid">
+                  Camino de Madrid
+                </option>
+              </select>
+            </label>
+            <label class="filter-label">
+              DIFICULTAD
+              <select class="field" id="difficulty-filter">
+                <option value="">
+                  Todas
+                </option>
+                <option value="facil">
+                  Fácil
+                </option>
+                <option value="media">
+                  Media
+                </option>
+                <option value="alta">
+                  Alta
+                </option>
+              </select>
+            </label>
+            <label class="filter-label">
+              ORDENAR POR
+              <select class="field" id="distance-sort">
+                <option value="">
+                  Orden original
+                </option>
+                <option value="asc">
+                  Menor distancia
+                </option>
+                <option value="desc">
+                  Mayor distancia
+                </option>
+              </select>
+            </label>
+            <span id="route-count" class="filter-count">
+              11 RUTAS
+            </span>
+          </div>
+          <div class="route-list" id="route-list">
+            <article id="frances" class="route-card" data-path="frances" data-difficulty="media" data-distance="780">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    01 / MÁS TRANSITADO
+                  </div>
+                  <h3>
+                    Camino Francés
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 780 km
+                </div>
+              </div>
+              <div class="route-meta">
+                RONCESVALLES → SANTIAGO · 30–33 ETAPAS ORIENTATIVAS
+              </div>
+              <p>
+                El itinerario jacobeo más conocido. Cruza Navarra, La Rioja, Castilla y León y Galicia; los trazados que entran por Roncesvalles y Somport confluyen en Puente la Reina.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Interior
+                </span>
+                <span class="chip">
+                  Patrimonio
+                </span>
+                <span class="chip">
+                  Muy popular
+                </span>
+              </div>
+            </article>
+            <article id="norte" class="route-card" data-path="norte" data-difficulty="alta" data-distance="825">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    02 / COSTA CANTÁBRICA
+                  </div>
+                  <h3>
+                    Camino del Norte
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 825 km
+                </div>
+              </div>
+              <div class="route-meta">
+                IRÚN → SANTIAGO · DISTANCIA VARIABLE
+              </div>
+              <p>
+                Recorre el litoral del norte peninsular entre mar, montaña y ciudades históricas, antes de adentrarse hacia Galicia.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Costa
+                </span>
+                <span class="chip">
+                  Desnivel
+                </span>
+                <span class="chip">
+                  Paisaje
+                </span>
+              </div>
+            </article>
+            <article id="primitivo" class="route-card" data-path="primitivo" data-difficulty="alta" data-distance="320">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    03 / RUTA HISTÓRICA
+                  </div>
+                  <h3>
+                    Camino Primitivo
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 320 km
+                </div>
+              </div>
+              <div class="route-meta">
+                OVIEDO → SANTIAGO · MONTAÑA
+              </div>
+              <p>
+                Una ruta de interior con tramos exigentes y paisajes montañosos, ligada a la peregrinación más antigua a Compostela.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Montaña
+                </span>
+                <span class="chip">
+                  Naturaleza
+                </span>
+                <span class="chip">
+                  Exigente
+                </span>
+              </div>
+            </article>
+            <article id="portugues" class="route-card" data-path="portugues" data-difficulty="media" data-distance="620">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    04 / DESDE PORTUGAL
+                  </div>
+                  <h3>
+                    Camino Portugués · interior
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 620 km
+                </div>
+              </div>
+              <div class="route-meta">
+                LISBOA → SANTIAGO · VARIANTES INTERIOR Y COSTA
+              </div>
+              <p>
+                Un camino de larga tradición que atraviesa Portugal y Galicia. La distancia cambia mucho según el punto de partida y el trazado.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Portugal
+                </span>
+                <span class="chip">
+                  Cultura
+                </span>
+                <span class="chip">
+                  Dos variantes
+                </span>
+              </div>
+            </article>
+            <article id="ingles" class="route-card" data-path="ingles" data-difficulty="media" data-distance="120">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    05 / EL CAMINO DEL MAR
+                  </div>
+                  <h3>
+                    Camino Inglés
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 120 km
+                </div>
+              </div>
+              <div class="route-meta">
+                FERROL → SANTIAGO · VARIANTE A CORUÑA MÁS CORTA
+              </div>
+              <p>
+                Ruta gallega que parte de puertos históricos. Comprueba el punto de inicio, pues la variante desde A Coruña tiene menor distancia.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Galicia
+                </span>
+                <span class="chip">
+                  Corto
+                </span>
+                <span class="chip">
+                  Costa
+                </span>
+              </div>
+            </article>
+            <article id="finisterre" class="route-card" data-path="fisterra" data-difficulty="media" data-distance="90">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    06 / MÁS ALLÁ
+                  </div>
+                  <h3>
+                    Fisterra y Muxía
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 90 km
+                </div>
+              </div>
+              <div class="route-meta">
+                SANTIAGO → COSTA DA MORTE · RUTA POSTERIOR
+              </div>
+              <p>
+                Una prolongación desde Santiago hacia el océano Atlántico, con final en Fisterra y/o Muxía.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Atlántico
+                </span>
+                <span class="chip">
+                  Prolongación
+                </span>
+                <span class="chip">
+                  Costa da Morte
+                </span>
+              </div>
+            </article>
+            <article id="portugues-costa" class="route-card" data-path="portugues" data-difficulty="media" data-distance="270">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    07 / LITORAL ATLÁNTICO
+                  </div>
+                  <h3>
+                    Portugués de la Costa
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 270 km
+                </div>
+              </div>
+              <div class="route-meta">
+                PORTO → SANTIAGO · VARIANTES CAMBIANTES
+              </div>
+              <p>
+                Sigue el litoral portugués hacia Galicia y se conecta con el trazado interior. La distancia varía con el punto de partida y la variante.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Portugal
+                </span>
+                <span class="chip">
+                  Costa
+                </span>
+                <span class="chip">
+                  Atlántico
+                </span>
+              </div>
+            </article>
+            <article id="plata" class="route-card" data-path="plata" data-difficulty="alta" data-distance="1000">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    08 / EL GRAN SUR
+                  </div>
+                  <h3>
+                    Vía de la Plata / Mozárabe
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 1.000 km
+                </div>
+              </div>
+              <div class="route-meta">
+                SEVILLA → SANTIAGO · INTERIOR PENINSULAR
+              </div>
+              <p>
+                Un largo recorrido hacia el norte por antiguas calzadas y ciudades monumentales; existen enlaces y variantes.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Larga distancia
+                </span>
+                <span class="chip">
+                  Interior
+                </span>
+                <span class="chip">
+                  Historia
+                </span>
+              </div>
+            </article>
+            <article id="invierno" class="route-card" data-path="invierno" data-difficulty="media" data-distance="220">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    09 / RUTA ALTERNATIVA
+                  </div>
+                  <h3>
+                    Camino de Invierno
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 220 km
+                </div>
+              </div>
+              <div class="route-meta">
+                PONFERRADA → SANTIAGO · ENLACE A GALICIA
+              </div>
+              <p>
+                Una entrada alternativa a Galicia desde El Bierzo, por valles y comarcas históricas hasta enlazar con rutas jacobeas.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Galicia
+                </span>
+                <span class="chip">
+                  Interior
+                </span>
+                <span class="chip">
+                  Alternativa
+                </span>
+              </div>
+            </article>
+            <article id="madrid" class="route-card" data-path="madrid" data-difficulty="media" data-distance="676">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    10 / DESDE LA CAPITAL
+                  </div>
+                  <h3>
+                    Camino de Madrid
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 676 km
+                </div>
+              </div>
+              <div class="route-meta">
+                MADRID → SAHAGÚN → SANTIAGO · ENLACE CON EL FRANCÉS
+              </div>
+              <p>
+                Parte de Madrid y cruza la meseta hasta Sahagún, donde enlaza con el Camino Francés para continuar hacia Compostela.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Meseta
+                </span>
+                <span class="chip">
+                  Interior
+                </span>
+                <span class="chip">
+                  Larga distancia
+                </span>
+              </div>
+            </article>
+            <article id="frances-sarria" class="route-card" data-path="frances" data-difficulty="facil" data-distance="115">
+              <div class="route-top">
+                <div>
+                  <div class="eyebrow">
+                    11 / TRAMO POPULAR
+                  </div>
+                  <h3>
+                    Camino Francés desde Sarria
+                  </h3>
+                </div>
+                <div class="distance">
+                  ≈ 115 km
+                </div>
+              </div>
+              <div class="route-meta">
+                SARRIA → SANTIAGO · 5–6 JORNADAS ORIENTATIVAS
+              </div>
+              <p>
+                El tramo gallego más popular del Francés, con unos 114,9 km hasta Santiago según Turismo de Galicia. Revisa las condiciones de la Compostela con la Oficina del Peregrino.
+              </p>
+              <div class="chips">
+                <span class="chip">
+                  Galicia
+                </span>
+                <span class="chip">
+                  Corto
+                </span>
+                <span class="chip">
+                  Popular
+                </span>
+              </div>
+            </article>
+          </div>
+          <p class="notice" style="margin-top:20px">
+            Las cifras son aproximadas y dependen del trazado, las variantes y el punto elegido. No uses estas estimaciones como navegación: consulta mapas y señalización actualizados.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                FUENTES PARA SEGUIR EXPLORANDO
+              </div>
+              <h2>
+                Información de confianza.
+              </h2>
+            </div>
+            <p>
+              Consulta las fuentes oficiales para conocer requisitos, trazados y detalles antes de salir.
+            </p>
+          </div>
+          <div class="source-list">
+            <a href="https://oficinadelperegrino.com/preparacion/planificacion/" target="_blank" rel="noopener">
+              Oficina del Peregrino · planificación y rutas oficiales
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://oficinadelperegrino.com/peregrinacion/la-compostela/" target="_blank" rel="noopener">
+              Oficina del Peregrino · condiciones de la Compostela
+              <span>
+                oficinadelperegrino.com ↗
+              </span>
+            </a>
+            <a href="https://www.spain.info/es/ruta/camino-frances-santiago/" target="_blank" rel="noopener">
+              Spain.info · Camino Francés y consejos de viaje
+              <span>
+                spain.info ↗
+              </span>
+            </a>
+            <a href="https://www.caminodesantiago.gal/es/planifica/etapas" target="_blank" rel="noopener">
+              Xunta de Galicia · etapas del Camino
+              <span>
+                caminodesantiago.gal ↗
+              </span>
+            </a>
+            <a href="https://caminodesantiago.dgt.es/caminos/camino-de-invierno/" target="_blank" rel="noopener">
+              DGT · datos de ruta del Camino de Invierno
+              <span>
+                caminodesantiago.dgt.es ↗
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="svg/shell-star.svg" alt="">
+              <span>
+                <b>
+                  Camino · Santiago
+                </b>
+                <small>
+                  EL VIAJE TAMBIÉN ES EL CAMINO
+                </small>
+              </span>
+            </a>
+            <p>
+              Una guía de inspiración y planificación. Comprueba datos, servicios y condiciones sobre el terreno antes de emprender cada etapa.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="rutas.html">
+              Explorar rutas
+            </a>
+            <a href="etapas.html">
+              Etapas
+            </a>
+            <a href="planifica.html">
+              Planificador
+            </a>
+            <a href="material.html">
+              Equipamiento
+            </a>
+          </div>
+        </div>
+        <div class="copyright">
+          GUÍA INDEPENDIENTE · DISTANCIAS ORIENTATIVAS · BUEN CAMINO.
+        </div>
+      </div>
+    </footer>
+    <div class="toast" role="status">
+    </div>
+    <script src="js/app.js">
+    </script>
+  </body>
+</html>
